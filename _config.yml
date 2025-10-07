@@ -1,0 +1,41 @@
+# Site settings
+title: Hudson's Tips & Tricks
+email: github@hudsont.au
+description: >-
+  A collection of useful IT tips, tricks, and solutions I've learned along the way.
+baseurl: ""
+url: "https://hudson-thomas.github.io"
+
+# Build settings
+theme: minima
+markdown: kramdown
+
+# Plugins
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+# Display settings
+show_excerpts: true
+# Social links (optional - remove if not needed)
+github_username: hudson-thomas
+
+# Navigation order
+header_pages:
+  - index.md
+  - posts.md
+  - about.md
+  - ai-policy.md
+
+# Default front matter
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "Hudson"
+
+# Exclude files from processing
+exclude:
+  - CLAUDE.md
