@@ -196,7 +196,7 @@ This guide will show you how I set up my site, including themes and pages. The j
     gem "wdm", "~> 0.1", :platforms => [:mingw, :x64_mingw, :mswin]
     ```
 * Then run `bundle install` to install dependencies
-* Finally run, `bundle exec jekyll serve` to start. If you get an error about future posts append `--future` to the end.
+* Finally run, `bundle exec jekyll serve` to start. If you get an error about future posts append `--future` to the end. Also double check the date, time, and timezone at the top of the post.
 * Visit http://localhost:4000
 * Changes will occur automatically, simply refresh.
 * I also suggest adding a `.gitignore` to keep dev stuff out of the production repo:
@@ -219,7 +219,7 @@ This guide will show you how I set up my site, including themes and pages. The j
 
 * Push to GitHub (`git add . && git commit -m "commit message" && git push origin main`)
 * Your site will be accessible at https://your-user-name.github.io in a few minutes.
-* If it is still has not loaded, double check your Pages settings under Settings in your repo.
+* If after a few mins it still has not loaded, double check your Pages settings under Settings in your repo.
 
 ## Step 5:
 
