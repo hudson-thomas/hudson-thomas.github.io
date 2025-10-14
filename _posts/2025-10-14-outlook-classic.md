@@ -5,7 +5,7 @@ date: 2025-10-14 14:30:00 +1000
 categories: winget windows howto
 tags: [winget, windows, howto]
 ---
-A tiny guide to installing Outlook Classic via Winget
+A tiny guide to installing Outlook Classic via Winget.
 
 # How to: Install Outlook Classic via WinGet
 
