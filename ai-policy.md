@@ -6,19 +6,17 @@ permalink: /ai-policy/
 
 # AI Usage Policy
 
-I use AI tools as part of the content creation and publishing process.
+I use AI tools as part of the content creation and publishing process. Posts are tagged to indicate the level of AI involvement.
 
-## How AI is Used
+## AI Usage Tags
 
-**Content Review:** All content on this blog is reviewed by AI prior to publishing. This helps catch errors, improve clarity, and ensure quality.
+**AI Generated** - AI was fed my notes or other context and told to write the post. I review and edit the output before publishing.
 
-**Content Generation:** Some posts may be partially generated with AI assistance. When AI is used for content generation, it will be clearly noted either:
-- Within the article itself (typically as a disclaimer), or
-- In the footer of the post
+**AI Assisted** - I wrote most of the post myself and used AI for some portions. Code examples in these posts are most likely AI written.
 
-## Transparency
+**AI Reviewed** - I wrote the entire post by hand and simply used AI for wording and typo checks.
 
-I believe in being transparent about AI usage. Any significant AI-generated content will be acknowledged so readers know what they're reading.
+Posts without a tag have no AI involvement.
 
 ## Human Oversight
 
@@ -26,4 +24,4 @@ While AI assists with content, all posts are reviewed and approved by me before 
 
 ---
 
-*Last updated: October 2025*
+*Last updated: December 2025*

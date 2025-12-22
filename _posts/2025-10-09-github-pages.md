@@ -4,6 +4,7 @@ title: "How to: GitHub Pages Jekyll-based Blog"
 date: 2025-10-09 14:30:00 +1000
 categories: linux git web howto
 tags: [linux, git, web, howto]
+ai_usage: assisted
 ---
 A quick guide on how to set up a blog just like this one on GitHub Pages.
 
