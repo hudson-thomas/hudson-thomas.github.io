@@ -4,29 +4,23 @@ title: About
 permalink: /about/
 ---
 
-# About This Blog
+# About
 
-This blog is my personal collection of technical tips, tricks, and solutions that I've found useful in my work and personal life. I created it because:
+I'm Hudson, an IT professional with a homelab.
 
-1. **I keep forgetting things** - Writing them down helps me remember
-2. **I search for the same solutions repeatedly** - Now I have my own reference
-3. **Others might find it useful** - Because why not?
+By day I work in IT support and administration. By night I experiment in my homelab. This site documents that.
 
-## What I Write About
+## What I'm Into
 
-- Linux/Windows command line productivity
-- Workflows and tricks
-- Development tools and configurations
-- System administration solutions
-- Problems I've solved (so I don't solve them twice)
+- Self-hosting and infrastructure
+- Linux and Windows administration
+- Networking and security
+- Automation and scripting
+- Breaking things (and fixing them)
 
 ## Philosophy
 
-I keep posts **short and practical**. No fluff, just the solution with enough context to understand when to use it.
-
-## About Me
-
-I'm a Junior IT Admin who enjoys finding efficient ways to do things. When I discover a useful trick or solve an annoying problem, I document it here.
+Most posts are **short and practical**. Here's what broke, here's how I fixed it, here's what I learned. No fluff.
 
 ## Contact
 
@@ -36,5 +30,3 @@ I'm a Junior IT Admin who enjoys finding efficient ways to do things. When I dis
 ## This Site
 
 Built with Jekyll and hosted on GitHub Pages.
-
----

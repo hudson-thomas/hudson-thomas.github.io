@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Repository Overview
 
-Jekyll blog "Tech Tips & Tricks" by Hudson Thomas (Junior IT Admin). Hosted on GitHub Pages at https://hudson-thomas.github.io. Focus: Linux/Windows tips, workflows, development tools, system administration solutions.
+Jekyll blog "Hudson's Homelab & Learning Log" by Hudson Thomas. Hosted on GitHub Pages at https://hudson-thomas.github.io. Focus: homelab documentation, self-hosting, infrastructure projects, debugging adventures, and lessons learned.
 
 ## Development Commands
 
@@ -50,7 +50,7 @@ tags: [bash, productivity]
 ---
 ```
 
-**Standard categories:** linux, windows, git, bash, powershell, networking, ssh, development, productivity, troubleshooting, sysadmin
+**Standard categories:** homelab, linux, windows, networking, self-hosting, docker, debugging, projects, til (today I learned), sysadmin
 
 ## Static Pages
 
@@ -69,3 +69,7 @@ permalink: /pagename/
 - Changes to posts/pages auto-rebuild (just refresh browser)
 - Default author set to "Hudson" in config
 - `show_excerpts: true` displays post previews on homepage
+
+## Writing Style
+
+- Use Australian English spelling (e.g., colour, organised, centre, virtualisation)

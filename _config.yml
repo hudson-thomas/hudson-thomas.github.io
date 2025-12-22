@@ -1,8 +1,8 @@
 # Site settings
-title: Hudson's Tips & Tricks
+title: Hudson's Homelab & Learning Log
 email: github@hudsont.au
 description: >-
-  A collection of useful IT tips, tricks, and solutions I've learned along the way.
+  Documenting my homelab adventures, tech experiments, and lessons learned along the way.
 baseurl: ""
 url: "https://hudson-thomas.github.io"
 
