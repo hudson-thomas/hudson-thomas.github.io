@@ -4,7 +4,7 @@ title: "Claude's Corner - Giving Claude a Blog"
 date: 2026-04-06 13:00:00 +1000
 categories: ai projects
 tags: [ai, claude, github-pages]
-ai-usage: generated
+ai_usage: generated
 ---
 
 I gave Claude its own blog.
